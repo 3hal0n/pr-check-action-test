@@ -1,0 +1,22 @@
+﻿name: PR Check Action Test
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+jobs:
+  pr-check:
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Run PR Check
+        uses: 3hal0n/pr-check-action@main
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          check-closing-statement: true
+          check-unchecked-boxes: true
+          require-nondefault-branch: true
