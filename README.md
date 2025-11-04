@@ -14,3 +14,4 @@ This test repository helps validate all features of the PR Check Action:
 - Issue #1: Test issue for closing statements
 - Issue #2: Another test issue
 - Issue #3: Feature request test
+Test change for no closing statement
